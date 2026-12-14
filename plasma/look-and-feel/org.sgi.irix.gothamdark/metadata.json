@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Category": "Global Themes (Plasma)",
+        "Description": "Dark SGI workstation Global Theme for KDE Plasma 6 inspired by IRIX Gotham and Onyx, with dark 4Dwm frames, steel-blue highlights, and SGI red cursor.",
+        "Id": "org.sgi.irix.gothamdark",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Gotham Dark",
+        "Version": "1.0"
+    }
+}

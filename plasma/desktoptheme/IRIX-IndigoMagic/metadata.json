@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Description": "SGI IRIX 6.5 Indigo Magic Desktop Plasma 6 style with chiseled Motif bevels, Toolchest popups, and SGI red checkmarks.",
+        "Id": "IRIX-IndigoMagic",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Indigo Magic",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

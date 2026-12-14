@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Description": "High-resolution SGI workstation wallpaper with classic steel-blue gradient, 3D perspective grid, and geometric cube wireframe.",
+        "Id": "IRIX-IndigoGrid",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Indigo Cube Grid"
+    }
+}

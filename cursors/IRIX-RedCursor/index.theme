@@ -1,0 +1,4 @@
+[Icon Theme]
+Name=IRIX Red Pointer
+Comment=Classic SGI IRIX crimson pointer cursor with white border
+Inherits=breeze_cursors

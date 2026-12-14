@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Description": "Classic speckled rose-granite desktop pattern inspired by the 1996 SGI IRIX 6.2 System Tour.",
+        "Id": "IRIX-GraniteRose",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Granite Rose (1996)"
+    }
+}

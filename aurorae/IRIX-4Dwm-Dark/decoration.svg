@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="210" viewBox="0 0 280 210">
+
+  <g id="decoration-topleft" transform="translate(10,10)">
+    <rect x="0" y="0" width="8" height="32" fill="#4c719e"/>
+    <!-- Outer 1px black edge on top and left -->
+    <rect x="0" y="0" width="8" height="1" fill="#0a0c10"/>
+    <rect x="0" y="0" width="1" height="32" fill="#0a0c10"/>
+    <!-- Outer 3D highlight on top (y=1) and left (x=1) -->
+    <rect x="1" y="1" width="7" height="1" fill="#84a8d2"/>
+    <rect x="1" y="1" width="1" height="31" fill="#84a8d2"/>
+    <!-- Inner frame bevel ridge (y=5..6 on top, x=5..6 on left) -->
+    <rect x="5" y="5" width="3" height="1" fill="#273e5a"/>
+    <rect x="5" y="5" width="1" height="27" fill="#273e5a"/>
+    <!-- 45-degree miter notch hint in corner -->
+    <polygon points="1,1 7,7 7,8 6,8 1,2" fill="#84a8d2" opacity="0.35"/>
+    <!-- Inner 1px black rule bordering titlebar & left inner seam -->
+    <rect x="7" y="7" width="1" height="25" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-top" transform="translate(18,10)">
+    <rect x="0" y="0" width="100" height="32" fill="#4c719e"/>
+    <!-- Outer top frame (y=0..7) -->
+    <rect x="0" y="0" width="100" height="1" fill="#0a0c10"/>
+    <rect x="0" y="1" width="100" height="1" fill="#84a8d2"/>
+    <rect x="0" y="2" width="100" height="3" fill="#4c719e"/>
+    <rect x="0" y="5" width="100" height="1" fill="#273e5a"/>
+    <rect x="0" y="6" width="100" height="1" fill="#4c719e"/>
+    <rect x="0" y="7" width="100" height="1" fill="#0a0c10"/>
+    <!-- Titlebar band (y=8..31) -->
+    <rect x="0" y="8" width="100" height="2" fill="#84a8d2"/>
+    <rect x="0" y="10" width="100" height="19" fill="#4c719e"/>
+    <rect x="0" y="29" width="100" height="2" fill="#273e5a"/>
+    <rect x="0" y="31" width="100" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-topright" transform="translate(118,10)">
+    <rect x="0" y="0" width="8" height="32" fill="#4c719e"/>
+    <!-- Outer 1px black edge on top and right -->
+    <rect x="0" y="0" width="8" height="1" fill="#0a0c10"/>
+    <rect x="7" y="0" width="1" height="32" fill="#0a0c10"/>
+    <!-- Outer top highlight tapering to corner -->
+    <rect x="0" y="1" width="6" height="1" fill="#84a8d2"/>
+    <!-- Outer right shadow bevel (x=6) -->
+    <rect x="6" y="1" width="1" height="31" fill="#273e5a"/>
+    <!-- Inner frame bevel highlight on right side (x=1) & top inner shadow (y=5) -->
+    <rect x="0" y="5" width="3" height="1" fill="#273e5a"/>
+    <rect x="1" y="7" width="1" height="25" fill="#84a8d2"/>
+    <!-- Inner 1px black rule bordering titlebar -->
+    <rect x="0" y="7" width="1" height="25" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-left" transform="translate(10,42)">
+    <rect x="0" y="0" width="8" height="100" fill="#4c719e"/>
+    <rect x="0" y="0" width="1" height="100" fill="#0a0c10"/>
+    <rect x="1" y="0" width="1" height="100" fill="#84a8d2"/>
+    <rect x="2" y="0" width="3" height="100" fill="#4c719e"/>
+    <rect x="5" y="0" width="1" height="100" fill="#273e5a"/>
+    <rect x="6" y="0" width="1" height="100" fill="#4c719e"/>
+    <rect x="7" y="0" width="1" height="100" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-center" transform="translate(18,42)">
+    <rect x="0" y="0" width="100" height="100" fill="#2e343d"/>
+  </g>
+
+  <g id="decoration-right" transform="translate(118,42)">
+    <rect x="0" y="0" width="8" height="100" fill="#4c719e"/>
+    <rect x="0" y="0" width="1" height="100" fill="#0a0c10"/>
+    <rect x="1" y="0" width="1" height="100" fill="#84a8d2"/>
+    <rect x="2" y="0" width="3" height="100" fill="#4c719e"/>
+    <rect x="5" y="0" width="1" height="100" fill="#4c719e"/>
+    <rect x="6" y="0" width="1" height="100" fill="#273e5a"/>
+    <rect x="7" y="0" width="1" height="100" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-bottomleft" transform="translate(10,142)">
+    <rect x="0" y="0" width="8" height="8" fill="#4c719e"/>
+    <rect x="0" y="0" width="1" height="8" fill="#0a0c10"/>
+    <rect x="0" y="7" width="8" height="1" fill="#0a0c10"/>
+    <rect x="1" y="0" width="1" height="6" fill="#84a8d2"/>
+    <rect x="1" y="6" width="7" height="1" fill="#273e5a"/>
+    <rect x="5" y="0" width="1" height="2" fill="#273e5a"/>
+    <rect x="6" y="1" width="2" height="1" fill="#84a8d2"/>
+    <rect x="7" y="0" width="1" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-bottom" transform="translate(18,142)">
+    <rect x="0" y="0" width="100" height="8" fill="#4c719e"/>
+    <rect x="0" y="0" width="100" height="1" fill="#0a0c10"/>
+    <rect x="0" y="1" width="100" height="1" fill="#84a8d2"/>
+    <rect x="0" y="2" width="100" height="4" fill="#4c719e"/>
+    <rect x="0" y="6" width="100" height="1" fill="#273e5a"/>
+    <rect x="0" y="7" width="100" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-bottomright" transform="translate(118,142)">
+    <rect x="0" y="0" width="8" height="8" fill="#4c719e"/>
+    <rect x="7" y="0" width="1" height="8" fill="#0a0c10"/>
+    <rect x="0" y="7" width="8" height="1" fill="#0a0c10"/>
+    <rect x="6" y="0" width="1" height="7" fill="#273e5a"/>
+    <rect x="0" y="6" width="7" height="1" fill="#273e5a"/>
+    <rect x="0" y="1" width="2" height="1" fill="#84a8d2"/>
+    <rect x="1" y="0" width="1" height="2" fill="#84a8d2"/>
+    <rect x="0" y="0" width="1" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-topleft" transform="translate(150,10)">
+    <rect x="0" y="0" width="8" height="32" fill="#3c434f"/>
+    <!-- Outer 1px black edge on top and left -->
+    <rect x="0" y="0" width="8" height="1" fill="#0a0c10"/>
+    <rect x="0" y="0" width="1" height="32" fill="#0a0c10"/>
+    <!-- Outer 3D highlight on top (y=1) and left (x=1) -->
+    <rect x="1" y="1" width="7" height="1" fill="#677284"/>
+    <rect x="1" y="1" width="1" height="31" fill="#677284"/>
+    <!-- Inner frame bevel ridge (y=5..6 on top, x=5..6 on left) -->
+    <rect x="5" y="5" width="3" height="1" fill="#1d2128"/>
+    <rect x="5" y="5" width="1" height="27" fill="#1d2128"/>
+    <!-- 45-degree miter notch hint in corner -->
+    <polygon points="1,1 7,7 7,8 6,8 1,2" fill="#677284" opacity="0.35"/>
+    <!-- Inner 1px black rule bordering titlebar & left inner seam -->
+    <rect x="7" y="7" width="1" height="25" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-top" transform="translate(158,10)">
+    <rect x="0" y="0" width="100" height="32" fill="#3c434f"/>
+    <!-- Outer top frame (y=0..7) -->
+    <rect x="0" y="0" width="100" height="1" fill="#0a0c10"/>
+    <rect x="0" y="1" width="100" height="1" fill="#677284"/>
+    <rect x="0" y="2" width="100" height="3" fill="#3c434f"/>
+    <rect x="0" y="5" width="100" height="1" fill="#1d2128"/>
+    <rect x="0" y="6" width="100" height="1" fill="#3c434f"/>
+    <rect x="0" y="7" width="100" height="1" fill="#0a0c10"/>
+    <!-- Titlebar band (y=8..31) -->
+    <rect x="0" y="8" width="100" height="2" fill="#677284"/>
+    <rect x="0" y="10" width="100" height="19" fill="#3c434f"/>
+    <rect x="0" y="29" width="100" height="2" fill="#1d2128"/>
+    <rect x="0" y="31" width="100" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-topright" transform="translate(258,10)">
+    <rect x="0" y="0" width="8" height="32" fill="#3c434f"/>
+    <!-- Outer 1px black edge on top and right -->
+    <rect x="0" y="0" width="8" height="1" fill="#0a0c10"/>
+    <rect x="7" y="0" width="1" height="32" fill="#0a0c10"/>
+    <!-- Outer top highlight tapering to corner -->
+    <rect x="0" y="1" width="6" height="1" fill="#677284"/>
+    <!-- Outer right shadow bevel (x=6) -->
+    <rect x="6" y="1" width="1" height="31" fill="#1d2128"/>
+    <!-- Inner frame bevel highlight on right side (x=1) & top inner shadow (y=5) -->
+    <rect x="0" y="5" width="3" height="1" fill="#1d2128"/>
+    <rect x="1" y="7" width="1" height="25" fill="#677284"/>
+    <!-- Inner 1px black rule bordering titlebar -->
+    <rect x="0" y="7" width="1" height="25" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-left" transform="translate(150,42)">
+    <rect x="0" y="0" width="8" height="100" fill="#3c434f"/>
+    <rect x="0" y="0" width="1" height="100" fill="#0a0c10"/>
+    <rect x="1" y="0" width="1" height="100" fill="#677284"/>
+    <rect x="2" y="0" width="3" height="100" fill="#3c434f"/>
+    <rect x="5" y="0" width="1" height="100" fill="#1d2128"/>
+    <rect x="6" y="0" width="1" height="100" fill="#3c434f"/>
+    <rect x="7" y="0" width="1" height="100" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-center" transform="translate(158,42)">
+    <rect x="0" y="0" width="100" height="100" fill="#2e343d"/>
+  </g>
+
+  <g id="decoration-inactive-right" transform="translate(258,42)">
+    <rect x="0" y="0" width="8" height="100" fill="#3c434f"/>
+    <rect x="0" y="0" width="1" height="100" fill="#0a0c10"/>
+    <rect x="1" y="0" width="1" height="100" fill="#677284"/>
+    <rect x="2" y="0" width="3" height="100" fill="#3c434f"/>
+    <rect x="5" y="0" width="1" height="100" fill="#3c434f"/>
+    <rect x="6" y="0" width="1" height="100" fill="#1d2128"/>
+    <rect x="7" y="0" width="1" height="100" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-bottomleft" transform="translate(150,142)">
+    <rect x="0" y="0" width="8" height="8" fill="#3c434f"/>
+    <rect x="0" y="0" width="1" height="8" fill="#0a0c10"/>
+    <rect x="0" y="7" width="8" height="1" fill="#0a0c10"/>
+    <rect x="1" y="0" width="1" height="6" fill="#677284"/>
+    <rect x="1" y="6" width="7" height="1" fill="#1d2128"/>
+    <rect x="5" y="0" width="1" height="2" fill="#1d2128"/>
+    <rect x="6" y="1" width="2" height="1" fill="#677284"/>
+    <rect x="7" y="0" width="1" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-bottom" transform="translate(158,142)">
+    <rect x="0" y="0" width="100" height="8" fill="#3c434f"/>
+    <rect x="0" y="0" width="100" height="1" fill="#0a0c10"/>
+    <rect x="0" y="1" width="100" height="1" fill="#677284"/>
+    <rect x="0" y="2" width="100" height="4" fill="#3c434f"/>
+    <rect x="0" y="6" width="100" height="1" fill="#1d2128"/>
+    <rect x="0" y="7" width="100" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-inactive-bottomright" transform="translate(258,142)">
+    <rect x="0" y="0" width="8" height="8" fill="#3c434f"/>
+    <rect x="7" y="0" width="1" height="8" fill="#0a0c10"/>
+    <rect x="0" y="7" width="8" height="1" fill="#0a0c10"/>
+    <rect x="6" y="0" width="1" height="7" fill="#1d2128"/>
+    <rect x="0" y="6" width="7" height="1" fill="#1d2128"/>
+    <rect x="0" y="1" width="2" height="1" fill="#677284"/>
+    <rect x="1" y="0" width="1" height="2" fill="#677284"/>
+    <rect x="0" y="0" width="1" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-maximized-center" transform="translate(10,170)">
+    <rect x="0" y="0" width="100" height="24" fill="#4c719e"/>
+    <rect x="0" y="0" width="100" height="1" fill="#0a0c10"/>
+    <rect x="0" y="1" width="100" height="2" fill="#84a8d2"/>
+    <rect x="0" y="3" width="100" height="18" fill="#4c719e"/>
+    <rect x="0" y="21" width="100" height="2" fill="#273e5a"/>
+    <rect x="0" y="23" width="100" height="1" fill="#0a0c10"/>
+  </g>
+
+  <g id="decoration-maximized-inactive-center" transform="translate(150,170)">
+    <rect x="0" y="0" width="100" height="24" fill="#3c434f"/>
+    <rect x="0" y="0" width="100" height="1" fill="#0a0c10"/>
+    <rect x="0" y="1" width="100" height="2" fill="#677284"/>
+    <rect x="0" y="3" width="100" height="18" fill="#3c434f"/>
+    <rect x="0" y="21" width="100" height="2" fill="#1d2128"/>
+    <rect x="0" y="23" width="100" height="1" fill="#0a0c10"/>
+  </g>
+</svg>

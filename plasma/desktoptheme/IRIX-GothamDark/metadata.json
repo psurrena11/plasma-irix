@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Description": "Dark SGI workstation Plasma 6 style inspired by IRIX Gotham and Onyx schemes.",
+        "Id": "IRIX-GothamDark",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Gotham Dark",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

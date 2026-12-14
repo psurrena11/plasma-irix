@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Description": "Authentic SGI IRIX 6.5 Indigo Magic solid steel-blue (#4c719e) desktop backdrop.",
+        "Id": "IRIX-IndigoBlue",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Indigo Blue"
+    }
+}

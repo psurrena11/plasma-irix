@@ -1,0 +1,11 @@
+# Large local video captures (referenced by URL in README.md and research/IRIX_RESEARCH.md)
+research/videos/*.mp4
+research/videos/*.mkv
+research/videos/*.webm
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*~

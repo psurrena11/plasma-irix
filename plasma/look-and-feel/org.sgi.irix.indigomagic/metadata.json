@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "irix-theme@localhost",
+                "Name": "SGI IRIX Theme Project"
+            }
+        ],
+        "Category": "Global Themes (Plasma)",
+        "Description": "Authentic SGI IRIX 6.5 Indigo Magic Desktop Global Theme for KDE Plasma 6, featuring 4Dwm window decorations, Motif bevels, SGI red pointer cursor, and steel-blue backdrop.",
+        "Id": "org.sgi.irix.indigomagic",
+        "License": "GPL-3.0-or-later",
+        "Name": "IRIX Indigo Magic",
+        "Version": "1.0"
+    }
+}
