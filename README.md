@@ -2,8 +2,6 @@
 
 A complete SGI IRIX **Indigo Magic Desktop** and **4Dwm** theme suite for **KDE Plasma 6**.
 
-Every color, border width, bevel step, and button glyph in this repository was measured and pixel-sampled directly from lossless screenshots of real Silicon Graphics IRIX 6.5 workstations and reference footage from SGI's 1996 IRIX 6.2 System Tour.
-
 ![IRIX Indigo Magic Preview](previews/irix_indigo_magic_preview.png)
 
 *IRIX Indigo Magic (light, default): warm khaki-olive 4Dwm active frames (`#a59f80`), neutral Motif chrome (`#c1c1c1`), SGI steel-blue backdrop (`#4c719e`), and the crimson red pointer cursor.*
